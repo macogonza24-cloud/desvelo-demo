@@ -1,6 +1,6 @@
 # Desvelo · demo
 
-Ropa para los que no duermen. Tienda de remeras urbanas hechas a pedido, con un motor para crear la tuya.
+Ropa para los que no duermen. Tienda de remeras urbanas con un motor para crear la tuya.
 
 **Probala: https://macogonza24-cloud.github.io/desvelo-demo/**
 
